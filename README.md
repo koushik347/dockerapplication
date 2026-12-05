@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dockerized Product Management Application
 
 A small full-stack application with React + Nginx, FastAPI, and MySQL, orchestrated using Docker Compose.
@@ -55,3 +56,6 @@ Nginx forwards `/api/*` requests to the backend. The browser only needs to reach
 - The example `.env` values are for local learning only. Use strong secrets in real deployments.
 - Do not commit your `.env` file to Git.
 - MySQL data is persisted in the `mysql_data` volume. Avoid `docker compose down -v` unless you intentionally want to delete it.
+=======
+# dockerapplication
+>>>>>>> b4a0414c6da00b3767a13e5aedeb2409357f209c
